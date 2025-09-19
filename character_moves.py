@@ -94,6 +94,5 @@ while True:
     move_rectangle()
     move_triangle()
     move_circle()
-    break
 
 close_canvas()
