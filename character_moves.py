@@ -62,18 +62,23 @@ def draw_boy(x: float, y: float):
 def move_up():
     print("moving_up")
     for x in range(800, 400, -20):
-        y = -(3/2)*x + 1200
+        y = -(3/2)*x + 1250
         draw_boy(x, y)
     pass
 
 
 def move_down():
     print("moving_down")
+    for x in range(400, 0, -20):
+        y = (3/2)*x + 50
+        draw_boy(x, y)
     pass
 
 
 def move_straight():
     print("moving_straight")
+    for x in range(0, 800, 20):
+        draw_boy(x, 50)
     pass
 
 
