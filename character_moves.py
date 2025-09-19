@@ -53,9 +53,14 @@ def draw_boy(x: float, y: float):
     delay(0.1)
 
 
+def move_triangle():
+    pass
+
+
 while True:
-    # move_circle()
     move_rectangle()
+    move_triangle()
+    move_circle()
     break
 
 close_canvas()
