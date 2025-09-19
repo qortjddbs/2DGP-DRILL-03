@@ -7,7 +7,7 @@ boy = load_image('character.png')
 
 def move_top():
     print('Moving Top')
-    for x in range(0, 800, 5):
+    for x in range(800, 0, -10):
         draw_boy(x, 550)
     pass
 
@@ -24,6 +24,8 @@ def move_bottom():
 
 def move_left():
     print('Moving Left')
+    for y in range (550, 50, -10):
+        draw_boy(0, y)
     pass
 
 
@@ -59,8 +61,8 @@ def move_triangle():
 
 while True:
     move_rectangle()
-    move_triangle()
-    move_circle()
+    # move_triangle()
+    # move_circle()
     break
 
 close_canvas()
