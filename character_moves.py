@@ -59,8 +59,26 @@ def draw_boy(x: float, y: float):
     delay(0.1)
 
 
+def move_up():
+    print("moving_up")
+    pass
+
+
+def move_down():
+    print("moving_down")
+    pass
+
+
+def move_straight():
+    print("moving_straight")
+    pass
+
+
 def move_triangle():
     print("move_triangle")
+    move_up()
+    move_down()
+    move_straight()
     pass
 
 
